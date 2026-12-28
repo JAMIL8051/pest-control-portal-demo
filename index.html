@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pest Control Portal - demo</title>
+<meta name="description" content="A site-visit portal for building pest control: plan the day, record each visit with comments, and get a monthly report automatically.">
+<style>
+  :root { --ink:#1d2733; --muted:#5b6876; --line:#e3e8ee; --brand:#0172ad; --soft:#f4f7fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fff; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  header { padding:56px 0 40px; border-bottom:1px solid var(--line); background:var(--soft); }
+  h1 { font-size:2.3rem; line-height:1.15; margin:0 0 12px; }
+  .lead { font-size:1.15rem; color:var(--muted); max-width:720px; margin:0 0 28px; }
+  .tag { display:inline-block; font-size:.8rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--brand); margin-bottom:10px; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-block; padding:12px 20px; border-radius:8px; text-decoration:none; font-weight:600; border:1px solid var(--brand); }
+  .btn.primary { background:var(--brand); color:#fff; }
+  .btn.secondary { color:var(--brand); background:#fff; }
+  section { padding:48px 0; border-bottom:1px solid var(--line); }
+  h2 { font-size:1.5rem; margin:0 0 20px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .step { border:1px solid var(--line); border-radius:10px; padding:20px; }
+  .step b { display:block; font-size:1.05rem; margin-bottom:6px; }
+  .step .n { display:inline-flex; width:28px; height:28px; border-radius:50%; background:var(--brand); color:#fff; align-items:center; justify-content:center; font-weight:700; margin-bottom:10px; }
+  .step p { margin:0; color:var(--muted); }
+  figure { margin:0 0 40px; }
+  figure img { width:100%; border:1px solid var(--line); border-radius:10px; box-shadow:0 4px 18px rgba(0,0,0,.06); }
+  figcaption { color:var(--muted); margin-top:10px; }
+  figcaption b { color:var(--ink); }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(420px,1fr)); gap:28px; }
+  ul.plain { margin:0; padding-left:20px; }
+  ul.plain li { margin-bottom:6px; }
+  .note { background:var(--soft); border-left:4px solid var(--brand); padding:14px 18px; border-radius:6px; color:var(--muted); }
+  footer { padding:32px 0 48px; color:var(--muted); font-size:.92rem; }
+  @media (max-width:520px) { .grid2 { grid-template-columns:1fr; } h1 { font-size:1.8rem; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="tag">Demo · made-up data</span>
+    <h1>Pest Control Portal</h1>
+    <p class="lead">A simple portal for a building's pest-control work. Plan the day's site visits, record each visit with
+      the technician's comments, and get a clear monthly report automatically at the end of every month.</p>
+    <div class="btns">
+      <a class="btn primary" href="sample-report/report.html">Open a sample monthly report</a>
+      <a class="btn secondary" href="#try">Try it on Windows</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><b>Plan the day</b><p>Type the units to visit today, for example "301, 415, 512". Units with a follow-up due are suggested automatically.</p></div>
+      <div class="step"><span class="n">2</span><b>Record each visit</b><p>Click a unit, note what was found and treated, and write your comments. The day's list shows what is done and what is left.</p></div>
+      <div class="step"><span class="n">3</span><b>Monthly report, automatically</b><p>When the month ends, a report is written with every visit and comment, the highest-risk units, follow-ups and trends.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Screens</h2>
+    <figure><img src="screenshots/1_schedule.png" alt="Today's schedule" loading="lazy">
+      <figcaption><b>Today's schedule.</b> Units planned for the day, which are visited, and the comments from each visit.</figcaption></figure>
+    <div class="grid2">
+      <figure><img src="screenshots/2_record_visit.png" alt="Recording a visit" loading="lazy">
+        <figcaption><b>Record a visit.</b> Findings, treatment, unit conditions and comments. Follow-ups are booked automatically.</figcaption></figure>
+      <figure><img src="screenshots/3_month.png" alt="Site visits for the month" loading="lazy">
+        <figcaption><b>The month so far.</b> Every visit and comment, day by day. This list goes into the monthly report.</figcaption></figure>
+      <figure><img src="screenshots/4_dashboard.png" alt="Dashboard" loading="lazy">
+        <figcaption><b>Dashboard.</b> Priority units, overdue follow-ups, spread between neighbouring units and barriers to treatment.</figcaption></figure>
+      <figure><img src="screenshots/5_unit.png" alt="Unit history" loading="lazy">
+        <figcaption><b>Unit history.</b> Every visit, finding and treatment for one unit in one place.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid2">
+      <ul class="plain">
+        <li>Daily site-visit schedule with done / no access / still to visit</li>
+        <li>Visit records with findings, treatments, products and comments</li>
+        <li>Automatic follow-ups by pest type, with overdue warnings</li>
+        <li>Monthly report: site visits and comments, risk ranking, heatmaps, trends</li>
+      </ul>
+      <ul class="plain">
+        <li>Excel export in the building's own workbook layout, and Excel import</li>
+        <li>Runs on one Windows laptop, works offline, nothing to sign up for</li>
+        <li>Password-protected, with nightly backups</li>
+        <li>One-click installer, with no technical set-up</li>
+      </ul>
+    </div>
+    <p style="margin-top:20px"><a href="sample-report/report.html">Sample monthly report</a> ·
+      <a href="sample-report/pest_control_workbook.xlsx">Sample Excel workbook</a></p>
+  </div>
+</section>
+
+<section id="try">
+  <div class="wrap">
+    <h2>Try it on Windows</h2>
+    <p>The demo installs on a Windows 10 or 11 laptop with about three months of made-up visits, so every screen and report has something to show.
+      It needs no administrator rights and no internet after the download.</p>
+    <div class="btns" style="margin:20px 0">
+      <a class="btn primary" href="https://github.com/JAMIL8051/pest-control-portal-demo/releases/latest/download/PestControlDemo-Setup-v0.7.0.exe">Download the installer (.exe)</a>
+      <a class="btn secondary" href="https://github.com/JAMIL8051/pest-control-portal-demo/releases/latest/download/PestControlDemo-v0.7.0-windows.zip">Download the zip</a>
+    </div>
+    <ul class="plain">
+      <li><b>Installer:</b> double-click it, choose a password, and click Install. Then open <i>Pest Control Demo</i> from the desktop and log in as <b>demo</b>.</li>
+      <li>If Windows says "Windows protected your PC", click <i>More info</i>, then <i>Run anyway</i>.</li>
+      <li><b>If Windows blocks the installer:</b> download the zip, right-click it and choose <i>Extract All</i>, then double-click <b>Install.cmd</b>.</li>
+    </ul>
+    <p class="note">Everything in this demo (the building, units, visits, technicians, products and comments) is made up.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Pest Control Portal · built by Jamil Reza Chowdhury</div>
+</footer>
+</body>
+</html>
